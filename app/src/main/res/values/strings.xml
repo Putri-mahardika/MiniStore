@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">MiniStore</string>
+    <string name="login_title">Welcome to MiniStore</string>
+    <string name="register_title">Create an Account</string>
+    <string name="username">Username</string>
+    <string name="password">Password</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="login_button">Sign In</string>
+    <string name="register_button">Sign Up</string>
+    <string name="go_to_register">Don\'t have an account? Register here</string>
+    <string name="go_to_login">Already have an account? Sign in here</string>
+    <string name="checkout">Checkout</string>
+    <string name="pay_now">Pay Now</string>
+    <string name="select_payment_method">Select Payment Method</string>
+    <string name="transaction_summary">Checkout Summary</string>
+    <string name="payment_receipt">Payment Receipt</string>
+    <string name="grand_total">Grand Total</string>
+    <string name="payment_successful">Payment Successful!</string>
+    <string name="back_to_store">Back to Store</string>
+    <string name="stock_label">Stock: %d</string>
+    <string name="items_selected">%d items</string>
+    <string name="item_selected">%d item</string>
+</resources>
